@@ -8,13 +8,6 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-32 pb-20 relative z-10 w-full">
         <div className="grid lg:grid-cols-[1.4fr_1fr] gap-16 items-center">
           <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-surface border border-border mb-8">
-              <div className="w-2 h-2 rounded-full bg-foreground animate-pulse" />
-              <span className="text-sm font-medium text-foreground">
-                SaaS House · Produtos digitais que funcionam
-              </span>
-            </div>
-
             <h1 className="text-[2.6rem] sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.08] mb-6">
               Criamos SaaS que{" "}
               <span className="highlight">simplificam negócios</span>
