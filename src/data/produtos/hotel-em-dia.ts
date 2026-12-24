@@ -38,7 +38,7 @@ export const hotelEmDia: Product = {
   ],
   platforms: ["web", "ios", "android"],
   platformNote:
-    "Funciona no navegador do computador e do celular. Também tem app para iOS e Android.",
+    "Funciona no navegador do computador e do celular. Também tem app na App Store e no Google Play.",
   shot: {
     src: painel,
     alt: "Painel da rede no Hotel em Dia com índice da rede, compliance documental, hotéis abaixo do mínimo e ações no prazo, com dados de demonstração",
@@ -117,6 +117,16 @@ export const hotelEmDia: Product = {
           "Arquivo vazio e validade anterior à emissão são barrados na hora. Foto escura e arquivo repetido geram aviso, e a rede pode exigir que o corporativo aprove o documento antes de ele contar.",
       },
       {
+        title: "App que funciona sem sinal",
+        description:
+          "No subsolo ou na casa de máquinas, a auditoria continua: respostas, fotos e ações ficam no aparelho e sobem quando a conexão volta. O app também avisa de documento a vencer e de ação para resolver.",
+      },
+      {
+        title: "Auditoria interna",
+        description:
+          "Auditorias que só o corporativo vê: o admin e o regional aplicam, a diretoria acompanha, e o resultado fica fora da nota do hotel.",
+      },
+      {
         title: "Português e inglês",
         description:
           "Cada pessoa escolhe usar o sistema em português ou em inglês, e a interface acompanha a escolha.",
@@ -160,7 +170,7 @@ export const hotelEmDia: Product = {
       },
       {
         q: "Funciona no celular?",
-        a: "Sim. Funciona no navegador do celular e do computador, e a auditoria aparece uma pergunta por vez. Também há app para iOS e Android.",
+        a: "Sim. Funciona no navegador do celular e do computador, e a auditoria aparece uma pergunta por vez. Também há app na App Store e no Google Play, que segue funcionando sem internet.",
       },
       {
         q: "A inteligência artificial decide sozinha?",

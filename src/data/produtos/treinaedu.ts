@@ -4,10 +4,12 @@ import dashboard from "@/assets/produtos/treinaedu/dashboard-admin.webp";
 import celular from "@/assets/produtos/treinaedu/player-mobile.webp";
 import certificado from "@/assets/produtos/treinaedu/certificado-publico.webp";
 import vencimentos from "@/assets/produtos/treinaedu/painel-vencimentos.webp";
+import trainer from "@/assets/produtos/treinaedu/trainer-plano.webp";
+import evidencias from "@/assets/produtos/treinaedu/evidencias.webp";
 import estudio from "@/assets/produtos/treinaedu/gerador-ia.webp";
 
 /*
- * Fontes: treinaedu.com (home, FAQ, /apresentacao/app, /certificate/verify)
+ * Fontes: treinaedu.com.br (home, conferida em 24/12/2026, FAQ, /apresentacao/app, /certificate/verify)
  * e o repositório treinaedu (app em mobile/, ComplianceService, rotas de
  * verificação do certificado). Capturas do próprio site, com a empresa
  * fictícia "Clínica Vida" (e2e/landing-shots.spec.ts). As telas do app
@@ -28,7 +30,7 @@ export const treinaedu: Product = {
     "Estúdio com IA que monta módulos, aulas e quiz a partir de um PDF ou texto, com revisão antes de publicar",
     "Controle de validade com lembretes e reciclagem atribuída automaticamente",
     "Certificado em PDF com QR Code e código único, verificável numa página pública",
-    "Relatórios por pessoa, grupo e período, em PDF e Excel",
+    "Canal de relato de riscos, com triagem por IA e plano de ação acompanhado pelo gestor",
   ],
   audience: [
     "Empresas médias e grandes",
@@ -72,6 +74,16 @@ export const treinaedu: Product = {
         },
       },
       {
+        title: "trAIner: o risco que a equipe vê, tratado até o fim",
+        description:
+          "Quem está na operação relata um risco, um quase acidente ou uma melhoria, com foto e, se quiser, sem se identificar. A IA faz a triagem e sugere o plano; o gestor decide, distribui as ações com prazo e confere a evidência. É um módulo ligado a pedido da empresa.",
+        shot: {
+          src: trainer,
+          alt: "Quadro de ações do trAIner, da ação a fazer à concluída, com responsável e prazo, com dados fictícios",
+          kind: "desktop",
+        },
+      },
+      {
         title: "Vencimentos e reciclagem",
         description:
           "Cada treinamento tem validade. A plataforma lembra antes do prazo e depois do atraso, avisa quando o certificado está para vencer e atribui a reciclagem sozinha.",
@@ -88,6 +100,16 @@ export const treinaedu: Product = {
         shot: {
           src: certificado,
           alt: "Página pública de verificação mostrando um certificado válido com QR Code, com dados fictícios",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "Prova do que foi feito na prática",
+        description:
+          "A aula pode pedir uma evidência: o colaborador envia a foto ou o PDF pelo celular, e a gestão aprova antes de o certificado sair.",
+        shot: {
+          src: evidencias,
+          alt: "Evidência enviada por um colaborador aberta para conferência, com um checklist fictício de higienização das mãos",
           kind: "desktop",
         },
       },
@@ -109,7 +131,7 @@ export const treinaedu: Product = {
       {
         title: "Relatórios e engajamento",
         description:
-          "Relatórios por pessoa, grupo, instrutor e período, em PDF e Excel, trilhas de aprendizagem e gamificação com pontos, conquistas e ranking.",
+          "Relatórios por pessoa, grupo, instrutor e período, em PDF e Excel, trilhas de aprendizagem com certificado próprio e gamificação com pontos, conquistas e ranking.",
       },
       {
         title: "Eleição da CIPA",
@@ -161,6 +183,10 @@ export const treinaedu: Product = {
       {
         q: "Integra com Google e Microsoft?",
         a: "Sim, com login único. Também há API pública com webhooks.",
+      },
+      {
+        q: "Dá para testar?",
+        a: "Sim. O teste dura 7 dias, com tudo liberado e sem cartão de crédito.",
       },
     ],
   },

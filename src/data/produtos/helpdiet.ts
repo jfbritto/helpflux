@@ -1,7 +1,7 @@
 import type { Product } from "../types";
 import logo from "@/assets/produtos/helpdiet/logo.webp";
 import temperaturas from "@/assets/produtos/helpdiet/temperaturas.webp";
-import celular from "@/assets/produtos/helpdiet/celular.webp";
+import rodada from "@/assets/produtos/helpdiet/app-rodada.webp";
 import relatorio from "@/assets/produtos/helpdiet/relatorio.webp";
 import validades from "@/assets/produtos/helpdiet/validades.webp";
 import areaGerencial from "@/assets/produtos/helpdiet/area-gerencial.webp";
@@ -10,7 +10,9 @@ import areaGerencial from "@/assets/produtos/helpdiet/area-gerencial.webp";
  * Fontes: helpdiet.com.br (home e llms.txt), planilhas.helpdiet.com.br
  * (política de privacidade e termos) e o repositório planilhasnutri
  * (app/Models/Planilha*.php, integração em app/Services/Integracao).
- * Capturas: assets do helpdiet-site, montadas com dados de demonstração.
+ * App: fichas na App Store e no Google Play, conferidas em 24/12/2026.
+ * Capturas: assets do helpdiet-site e mobile/loja do planilhasnutri, com a
+ * rede de demonstração "Velunora".
  */
 export const helpdiet: Product = {
   slug: "helpdiet",
@@ -25,7 +27,7 @@ export const helpdiet: Product = {
   highlights: [
     "26 planilhas de boas práticas prontas, cada uma com PDF dos registros",
     "Temperatura com cor: verde na faixa, amarelo perto do limite e vermelho fora dela",
-    "Pendências do dia e controle de produtos a vencer e vencidos",
+    "App para iPhone e Android que registra mesmo sem internet",
     "Aviso antes do prazo de serviços como dedetização e limpeza da caixa d'água",
     "Área gerencial com um cartão por unidade e relatórios em PDF e planilha",
   ],
@@ -35,23 +37,24 @@ export const helpdiet: Product = {
     "Nutricionistas",
     "Redes com várias unidades",
   ],
-  platforms: ["web"],
+  platforms: ["web", "ios", "android"],
   platformNote:
-    "Funciona no navegador do computador, do tablet e do celular, sem instalar nada.",
+    "Funciona no navegador, sem instalar nada. Também tem app na App Store e no Google Play.",
   shot: {
     src: temperaturas,
     alt: "Planilha de temperatura de equipamentos no HelpDiet, com cada leitura destacada em verde, amarelo ou vermelho, com dados de demonstração",
     kind: "desktop",
   },
   mobileShot: {
-    src: celular,
-    alt: "Página inicial de uma unidade no HelpDiet aberta no celular",
+    src: rodada,
+    alt: "Rodada de temperaturas no app do HelpDiet, sem conexão, com uma leitura dentro e outra fora da faixa, com dados de demonstração",
     kind: "mobile",
+    comBarraDeStatus: true,
   },
   page: {
     metaTitle: "HelpDiet: planilhas digitais de segurança dos alimentos | HelpFlux",
     metaDescription:
-      "Conheça o HelpDiet, da HelpFlux: 26 planilhas digitais de boas práticas para cozinhas profissionais, com temperatura por cor, validades, relatórios e PDF para a fiscalização.",
+      "Conheça o HelpDiet, da HelpFlux: 26 planilhas digitais de boas práticas para cozinhas profissionais, com app que funciona sem internet, validades, relatórios e PDF para a fiscalização.",
     lead: "O HelpDiet troca as planilhas de papel da cozinha por registros digitais, organizados por unidade, prontos para mostrar na fiscalização e fáceis de acompanhar à distância.",
     problemTitle: "Quando o controle da cozinha está no papel",
     problem: [
@@ -67,6 +70,17 @@ export const helpdiet: Product = {
           src: temperaturas,
           alt: "Lista de temperaturas de geladeiras, freezers e câmaras com marcações coloridas",
           kind: "desktop",
+        },
+      },
+      {
+        title: "App que funciona na câmara fria",
+        description:
+          "As 26 planilhas no celular, com a rodada de temperaturas numa lista só. Sem sinal, os lançamentos e as fotos ficam no aparelho e sobem sozinhos quando a conexão volta. Um celular pode servir à equipe toda, com a troca de pessoa.",
+        shot: {
+          src: rodada,
+          alt: "Rodada de temperaturas no app do HelpDiet, com o aviso de que o lançamento fica salvo sem conexão",
+          kind: "mobile",
+          comBarraDeStatus: true,
         },
       },
       {
@@ -145,7 +159,15 @@ export const helpdiet: Product = {
     faq: [
       {
         q: "Preciso instalar algum programa?",
-        a: "Não. O HelpDiet funciona no navegador do computador, do tablet ou do celular.",
+        a: "Não. O HelpDiet funciona no navegador do computador, do tablet ou do celular. Quem prefere usa o app, na App Store e no Google Play, com a mesma conta.",
+      },
+      {
+        q: "Funciona sem internet?",
+        a: "Pelo app, sim. O que for lançado sem sinal fica guardado no aparelho e sobe quando a conexão voltar.",
+      },
+      {
+        q: "Dá para testar?",
+        a: "Sim. São 14 dias com tudo liberado, para até 3 unidades, sem cartão.",
       },
       {
         q: "Serve para uma cozinha só?",

@@ -65,7 +65,7 @@ export const beautymetrics: Product = {
       {
         title: "Oito módulos numa conta só",
         description:
-          "Painel, produtos, serviços, cadeiras, despesas, precificação, produção e Raio-X, com usuários ilimitados e permissão por módulo.",
+          "Painel, produtos, serviços, cadeiras, despesas, precificação, produção e Raio-X, todas abertas desde o plano grátis. No plano Equipe, os usuários e as cadeiras são ilimitados.",
         shot: {
           src: modulos,
           alt: "Os oito módulos do BeautyMetrics: painel, produtos, serviços, cadeiras, despesas, precificação, produção e Raio-X",
@@ -90,7 +90,7 @@ export const beautymetrics: Product = {
       {
         title: "Começo rápido",
         description:
-          "Dados de exemplo do segmento para começar e, no site, uma calculadora de preço de serviço que funciona sem cadastro.",
+          "Fichas prontas do seu tipo de negócio já trazem os produtos e as quantidades: é marcar o que você faz, ajustar o preço e ver quanto sobra. No site, uma calculadora funciona sem cadastro.",
       },
     ],
     audienceDetail: [
@@ -130,7 +130,11 @@ export const beautymetrics: Product = {
       },
       {
         q: "Dá para testar?",
-        a: "Sim. O site oferece 14 dias de teste com tudo liberado, sem cartão.",
+        a: "Sim. O plano grátis não tem prazo nem pede cartão e vai até 3 serviços, com todas as telas abertas.",
+      },
+      {
+        q: "Quais são os planos?",
+        a: "Grátis, com até 3 serviços; Individual, para quem atende por conta própria, com serviços ilimitados; e Equipe, para salão, barbearia e clínica. Os valores estão no site do BeautyMetrics.",
       },
     ],
   },

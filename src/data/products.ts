@@ -5,6 +5,7 @@ import { helpcheck } from "./produtos/helpcheck";
 import { nutriii } from "./produtos/nutriii";
 import { treinaedu } from "./produtos/treinaedu";
 import { beautymetrics } from "./produtos/beautymetrics";
+import { taketicket } from "./produtos/taketicket";
 import { kanean } from "./produtos/kanean";
 
 export const SITE_URL = "https://helpflux.com.br";
@@ -20,7 +21,7 @@ export const areas: Area[] = [
     id: "saude",
     name: "Saúde e nutrição",
     description:
-      "O consultório do nutricionista clínico, da agenda ao plano alimentar.",
+      "O consultório do nutricionista clínico, da agenda ao plano alimentar, e o paciente entre as consultas.",
   },
   {
     id: "educacao",
@@ -31,6 +32,11 @@ export const areas: Area[] = [
     id: "beleza",
     name: "Beleza",
     description: "Custo, preço e lucro dos serviços de salões e clínicas.",
+  },
+  {
+    id: "eventos",
+    name: "Eventos",
+    description: "Ingressos, repasses e portaria de shows, festas e turnês.",
   },
   {
     id: "cidades",
@@ -48,6 +54,7 @@ export const products: Product[] = [
   nutriii,
   treinaedu,
   beautymetrics,
+  taketicket,
   kanean,
 ];
 

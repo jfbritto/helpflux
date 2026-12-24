@@ -24,7 +24,8 @@ export default function Hero() {
               Nascemos na prática, resolvendo problemas reais. Hoje mantemos
               produtos próprios para setores diferentes: do hotel à cozinha
               profissional, do consultório de nutrição ao salão de beleza, do
-              treinamento das equipes aos problemas da rua.
+              treinamento das equipes ao ingresso do show e aos problemas da
+              rua.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">

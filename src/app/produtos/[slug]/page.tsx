@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Cartão de compartilhamento gerado a partir da logo, da frase e da captura principal.
   // O ?v= muda quando o cartão muda: o /og fica 180 dias em cache (e nas redes sociais).
   const image = {
-    url: `/og/${product.slug}.jpg?v=20261019`,
+    url: `/og/${product.slug}.jpg?v=20261224`,
     width: 1200,
     height: 630,
     alt: `${product.name}: ${product.tagline}`,

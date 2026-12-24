@@ -3,13 +3,15 @@ import logo from "@/assets/produtos/helpcheck/logo.svg";
 import painel from "@/assets/produtos/helpcheck/painel-inicio.webp";
 import checklist from "@/assets/produtos/helpcheck/app-checklist.webp";
 import relatorio from "@/assets/produtos/helpcheck/relatorio-pdf.webp";
+import rotulo from "@/assets/produtos/helpcheck/painel-rotulo.webp";
+import portal from "@/assets/produtos/helpcheck/portal-inicio.webp";
 import planos from "@/assets/produtos/helpcheck/painel-planos.webp";
 
 /*
- * Fontes: helpcheck.com.br (home, FAQ, /recursos/treinamentos-e-certificados,
- * /privacidade) e o repositório helpcheck, branch mvp (app em mobile/,
- * modelo RDC 216 em database/seeders). Capturas do próprio site, com a
- * consultoria fictícia "Ribeiro Consultoria em Alimentos".
+ * Fontes: helpcheck.com.br (home e perguntas frequentes) e as fichas do app
+ * na App Store e no Google Play, conferidos em 24/12/2026, e o repositório
+ * helpcheck. Capturas do próprio site (public/images/site), com a
+ * "Consultoria Velunora", fictícia.
  */
 export const helpcheck: Product = {
   slug: "helpcheck",
@@ -18,15 +20,15 @@ export const helpcheck: Product = {
   site: "https://helpcheck.com.br",
   logo,
   logoKind: "tile",
-  tagline: "A visita técnica do consultor de alimentos, do checklist ao relatório, sem papel",
+  tagline: "A visita técnica do consultor de alimentos, do checklist ao relatório, mesmo sem sinal",
   summary:
-    "Checklist de boas práticas para consultores de segurança de alimentos, com nota ao vivo, foto em cada item, plano de ação e relatório em PDF com a marca da consultoria.",
+    "App e painel para consultores de segurança de alimentos: checklist com nota ao vivo, foto em cada item, plano de ação e relatório em PDF com a marca da consultoria.",
   highlights: [
     "Checklist com respostas conforme, parcial, não conforme e não se aplica, e nota calculada na hora",
-    "Modelo da RDC 216/2004 em toda conta nova, além de modelos próprios",
+    "Modelos prontos da RDC 216/2004 e da CVS 3/2026 (SP), além de modelos próprios",
     "Foto presa ao item e plano de ação com responsável, prazo e prioridade",
     "Relatório em PDF com a marca da consultoria, enviado ao cliente por e-mail ou link",
-    "Portal para o cliente acompanhar visitas e relatórios",
+    "Rótulo nutricional, ficha técnica e custo das receitas do cliente",
   ],
   audience: [
     "Nutricionistas consultoras",
@@ -35,7 +37,7 @@ export const helpcheck: Product = {
   ],
   platforms: ["web", "ios", "android"],
   platformNote:
-    "O painel funciona no navegador. O app para iOS e Android ainda não está nas lojas.",
+    "Painel no navegador e app na App Store e no Google Play, com a mesma conta.",
   shot: {
     src: painel,
     alt: "Painel da consultoria no HelpCheck com visitas no mês, média de pontuação, planos de ação e agenda, com dados fictícios",
@@ -51,8 +53,8 @@ export const helpcheck: Product = {
     metaTitle:
       "HelpCheck: checklist de boas práticas para consultores de alimentos | HelpFlux",
     metaDescription:
-      "Conheça o HelpCheck, da HelpFlux: checklist com nota ao vivo, foto por item, plano de ação e relatório em PDF com a marca da consultoria de segurança de alimentos.",
-    lead: "O HelpCheck foi feito para quem visita cozinhas e serviços de alimentação: o checklist é preenchido durante a visita e vira um relatório em PDF, sem retrabalho à noite.",
+      "Conheça o HelpCheck, da HelpFlux: app de visita técnica que funciona sem sinal, com checklist, nota ao vivo, plano de ação e relatório em PDF com a marca da consultoria.",
+    lead: "O HelpCheck foi feito para quem visita cozinhas e serviços de alimentação: o checklist é preenchido no celular durante a visita, mesmo sem internet, e vira um relatório em PDF, sem retrabalho à noite.",
     problemTitle: "Quando a visita termina e o trabalho continua",
     problem: [
       "Papel e prancheta na visita, fotos perdidas no WhatsApp, relatório montado à noite no editor de texto e plano de ação que ninguém cobra. Além disso, o documento do cliente vence sem aviso.",
@@ -62,7 +64,7 @@ export const helpcheck: Product = {
       {
         title: "Checklist com nota ao vivo",
         description:
-          "Respostas conforme, parcial, não conforme e não se aplica, com pesos e nota por seção e no total. Toda conta nova recebe o modelo da RDC 216/2004, e a consultoria pode criar modelos próprios, com versões.",
+          "Respostas conforme, parcial, não conforme e não se aplica, com pesos e nota por seção e no total. Os modelos da RDC 216/2004 e da CVS 3/2026 (SP) já vêm prontos, e a consultoria pode criar os próprios, com versões.",
         shot: {
           src: checklist,
           alt: "Itens do checklist com as respostas C, PC, NC e NA e botões de observação e foto",
@@ -83,7 +85,7 @@ export const helpcheck: Product = {
       {
         title: "Plano de ação 5W2H",
         description:
-          "Cada não conformidade pode virar uma ação com responsável, prazo e prioridade, com aviso diário do que venceu.",
+          "Cada não conformidade pode virar uma ação ainda durante a visita, com responsável, prazo e prioridade. Um aviso diário mostra o que venceu, e o cliente registra a evidência pelo portal.",
         shot: {
           src: planos,
           alt: "Lista de planos de ação com situação, prazo e cliente, com dados fictícios",
@@ -93,12 +95,37 @@ export const helpcheck: Product = {
       {
         title: "Visita sem internet",
         description:
-          "O app foi feito para funcionar sem sinal: a visita continua e tudo sincroniza sozinho quando a conexão volta. A localização é removida das fotos no envio.",
+          "Depois de baixar os clientes e os modelos, a visita inteira pode ser feita sem sinal: checklist, fotos, planos e assinaturas. Tudo sobe sozinho quando a conexão volta.",
       },
       {
         title: "Portal do cliente",
         description:
-          "O cliente acompanha visitas e relatórios num portal, sem custo extra por acesso.",
+          "O cliente vê os relatórios, os planos de ação e o que a consultoria publicar para ele, num portal com a marca dela ou no próprio app, sem custo extra por acesso.",
+        shot: {
+          src: portal,
+          alt: "Portal do cliente no HelpCheck, com o último relatório, a próxima visita e os planos de ação, com dados fictícios",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "Food tech: da receita ao rótulo",
+        description:
+          "A receita é montada com ingredientes da TACO, do IBGE e do USDA e gera o rótulo nutricional pela RDC 429/2020 e pela IN 75/2020, a ficha técnica, o custo e o preço de venda.",
+        shot: {
+          src: rotulo,
+          alt: "Rótulo nutricional de um bolo de cenoura fictício, com a tabela, a lupa de alto em açúcar e os alergênicos",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "Agenda da equipe",
+        description:
+          "Visitas, reuniões e treinamentos atribuídos a cada consultor, com repetição semanal ou mensal e a agenda do dia por e-mail. A visita começa pelo próprio evento.",
+      },
+      {
+        title: "IA que sugere, consultor que decide",
+        description:
+          "Redige a observação a partir da foto, sugere o plano de ação, rascunha POPs e receitas e importa um checklist de PDF, Word ou fotos. Nada é gravado sem a revisão do consultor.",
       },
       {
         title: "Treinamentos e certificados",
@@ -108,7 +135,7 @@ export const helpcheck: Product = {
       {
         title: "Planilhas e documentos",
         description:
-          "Planilhas de controle, como temperatura, cloro e óleo de fritura, com alerta de não conformidade, e documentos e POPs com aviso de validade.",
+          "São 29 planilhas de controle prontas, como temperatura, cloro e óleo de fritura, com alerta de não conformidade. Documentos e POPs têm aviso de validade, e 46 normas ficam numa biblioteca com a fonte oficial.",
       },
     ],
     audienceDetail: [
@@ -130,7 +157,11 @@ export const helpcheck: Product = {
     faq: [
       {
         q: "Tem aplicativo?",
-        a: "Sim, para Android e iPhone, mas ele ainda não está nas lojas. A conta, os clientes e os modelos já funcionam pelo painel web.",
+        a: "Sim, na App Store e no Google Play. Baixar é grátis, e a conta é a mesma do painel web.",
+      },
+      {
+        q: "Preciso de internet para fazer a visita?",
+        a: "Não. Depois que o app baixa os clientes e os modelos, a visita pode ser feita sem sinal e sobe para a conta quando a conexão voltar.",
       },
       {
         q: "O modelo da RDC 216 vem pronto?",
@@ -146,7 +177,11 @@ export const helpcheck: Product = {
       },
       {
         q: "Meu cliente consegue acompanhar?",
-        a: "Sim, pelo portal do cliente, que não cobra extra por acesso.",
+        a: "Sim, pelo portal do cliente ou pelo app, sem cobrança extra por acesso.",
+      },
+      {
+        q: "Dá para testar?",
+        a: "Sim. O site do HelpCheck oferece 30 dias grátis, com até 5 usuários e sem cartão de crédito.",
       },
     ],
   },

@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 
 export type Platform = "web" | "ios" | "android";
 
-export type AreaId = "hospitalidade" | "saude" | "educacao" | "beleza" | "cidades";
+export type AreaId = "hospitalidade" | "saude" | "educacao" | "beleza" | "eventos" | "cidades";
 
 export interface Area {
   id: AreaId;
