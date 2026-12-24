@@ -18,14 +18,14 @@ const items = [
   {
     icon: ReceiptIcon,
     title: "Cobrança e nota fiscal integradas",
-    text: "A assinatura é cobrada de forma recorrente pelo Asaas, com boleto, Pix ou cartão, conforme o produto. No Hotel em Dia, no HelpDiet e no TreinaEdu, a nota fiscal eletrônica sai pelo próprio sistema, ligada à cobrança.",
-    usedIn: ["Hotel em Dia", "HelpDiet", "TreinaEdu", "HelpCheck", "BeautyMetrics"],
+    text: "A assinatura é cobrada de forma recorrente pelo Asaas ou pelo Stripe, com boleto, Pix ou cartão, conforme o produto. No TakeTicket, a parte do organizador é separada na própria venda. No Hotel em Dia, no HelpDiet e no TreinaEdu, a nota fiscal eletrônica sai pelo próprio sistema, ligada à cobrança.",
+    usedIn: ["Hotel em Dia", "HelpDiet", "TreinaEdu", "HelpCheck", "Nutriii", "BeautyMetrics", "TakeTicket"],
   },
   {
     icon: PhoneIcon,
     title: "Apps para iOS e Android",
-    text: "Apps nativos para iPhone e Android. Os do Hotel em Dia, do TreinaEdu e do HelpCheck são feitos com Expo, a partir da mesma base. No Hotel em Dia e no HelpCheck, o app guarda o trabalho feito sem internet e envia quando a conexão volta. Os do TreinaEdu e do Kanean estão na App Store e no Google Play.",
-    usedIn: ["Hotel em Dia", "TreinaEdu", "HelpCheck", "Kanean"],
+    text: "Seis produtos já têm app na App Store e no Google Play. No Hotel em Dia, no HelpDiet e no HelpCheck, o app guarda o trabalho feito sem internet e envia quando a conexão volta. No Nutriii, o plano alimentar abre sem sinal.",
+    usedIn: ["Hotel em Dia", "HelpDiet", "HelpCheck", "Nutriii", "TreinaEdu", "Kanean"],
   },
   {
     icon: ShieldIcon,

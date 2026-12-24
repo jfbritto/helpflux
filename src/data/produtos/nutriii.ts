@@ -1,18 +1,21 @@
 import type { Product } from "../types";
 import logo from "@/assets/produtos/nutriii/logo.svg";
-import home from "@/assets/produtos/nutriii/home.webp";
-import recursos from "@/assets/produtos/nutriii/recursos.webp";
-import modulos from "@/assets/produtos/nutriii/modulos.webp";
-import dadosDeSaude from "@/assets/produtos/nutriii/dados-de-saude.webp";
+import agenda from "@/assets/produtos/nutriii/painel-agenda.webp";
+import plano from "@/assets/produtos/nutriii/painel-plano-editor.webp";
+import avaliacao from "@/assets/produtos/nutriii/painel-avaliacao.webp";
+import financeiro from "@/assets/produtos/nutriii/painel-financeiro.webp";
+import planoPdf from "@/assets/produtos/nutriii/plano-pdf.webp";
+import appPlano from "@/assets/produtos/nutriii/app-plano.webp";
+import appDiario from "@/assets/produtos/nutriii/app-diario.webp";
 
 /*
- * Fontes: o site nutriii.com.br (home, módulos, dados de saúde e perguntas
- * frequentes, conferidos em 12/11/2026) e o repositório nutriii (CLAUDE.md e
- * app/Support/SiteFaq.php).
- * Estágio: beta fechado, por convite, só na web. O app do paciente, o
- * financeiro e a IA vêm depois do beta: nada aqui diz que já funcionam.
- * Capturas: a primeira dobra da home e as seções "Por que o Nutriii" (sem o
- * cartão da IA), "Módulos" e "Dados de saúde" do site público.
+ * Fontes: o site nutriii.com.br (home e perguntas frequentes), as fichas do
+ * app na App Store e no Google Play, conferidos em 24/12/2026, e o
+ * repositório nutriii (CLAUDE.md e app/Support/SiteFaq.php).
+ * Estágio: cadastro aberto, com 30 dias grátis, e app nas duas lojas. A IA
+ * só transcreve o que a equipe dita: nada aqui diz que ela sugere.
+ * Capturas: public/images/site do repositório, as mesmas do site, com o
+ * "Consultório Velunora", fictício.
  * Logo: resources/brand/symbol.svg do repositório.
  */
 export const nutriii: Product = {
@@ -24,117 +27,153 @@ export const nutriii: Product = {
   logoKind: "tile",
   tagline: "O consultório de nutrição inteiro num lugar só",
   summary:
-    "Pacientes, agenda, prontuário, avaliação, exames, plano alimentar e prescrições para o nutricionista clínico, feitos para usar durante a consulta. Está em beta fechado, com nutricionistas convidados.",
+    "Pacientes, agenda, prontuário, avaliação, exames, plano alimentar, prescrições e financeiro para o nutricionista clínico, com um app que acompanha o paciente entre as consultas.",
   highlights: [
-    "Plano alimentar com bases de alimentos, medidas caseiras, substituições e o PDF com o logo e o CRN do consultório",
-    "Prontuário com anamnese por modelo, registro finalizado que só muda por adendo e a trilha de quem acessou",
-    "Avaliação por população, com antropometria, dobras, bioimpedância e acompanhamento da gestante",
-    "Exames com a faixa de referência por sexo e idade e o resultado fora dela sinalizado",
-    "A secretária cuida da agenda e do cadastro sem nunca ver o prontuário",
+    "Plano alimentar com medidas caseiras, substituições e o PDF com o logo e o CRN do consultório",
+    "App para o paciente, com o plano que abre sem internet, e para o nutricionista",
+    "Prontuário em que o registro finalizado só muda por adendo, com a trilha de quem acessou",
+    "Avaliação e exames com a referência de cada população e a evolução em gráfico",
+    "Financeiro com pacotes, parcelas, recibos em PDF e o resumo do ano",
   ],
-  audience: ["Nutricionistas clínicos", "Consultórios com equipe", "Secretárias"],
-  platforms: ["web"],
+  audience: ["Nutricionistas clínicos", "Consultórios com equipe", "Secretárias", "Pacientes"],
+  platforms: ["web", "ios", "android"],
   platformNote:
-    "Em beta fechado: o consultório entra com o convite da equipe do Nutriii. O app do paciente chega depois do beta.",
+    "Painel no navegador e app na App Store e no Google Play, com o modo do paciente e o do nutricionista.",
   shot: {
-    src: home,
-    alt: "Página inicial do Nutriii: o consultório de nutrição inteiro num lugar só, em beta fechado com nutricionistas convidados",
+    src: agenda,
+    alt: "Agenda da semana de um consultório no Nutriii, com as consultas por tipo e situação, com dados fictícios",
     kind: "desktop",
   },
+  mobileShot: {
+    src: appPlano,
+    alt: "Plano alimentar do dia aberto no app do paciente, com as opções de cada refeição",
+    kind: "mobile",
+    comBarraDeStatus: true,
+  },
   page: {
-    metaTitle: "Nutriii: sistema para o consultório de nutrição | HelpFlux",
+    metaTitle: "Nutriii: sistema e app para o consultório de nutrição | HelpFlux",
     metaDescription:
-      "Conheça o Nutriii, da HelpFlux: pacientes, agenda, prontuário, avaliação, exames, plano alimentar e prescrições para o nutricionista clínico, num sistema só.",
-    lead: "O Nutriii nasce com o nutricionista clínico do lado: cada tela é pensada para o tempo da consulta. Hoje ele está em beta fechado, e o consultório entra com o convite da nossa equipe.",
+      "Conheça o Nutriii, da HelpFlux: agenda, prontuário, avaliação, exames, plano alimentar, prescrições e financeiro para nutricionistas, com app para o paciente.",
+    lead: "O Nutriii acompanha o atendimento antes, durante e depois da consulta: da agenda ao plano alimentar, do prontuário ao recibo. Entre uma consulta e outra, o paciente segue o plano pelo app.",
     problemTitle: "Quando a consulta se divide entre vários programas",
     problem: [
       "A ficha numa ferramenta, a agenda em outra, o plano alimentar montado à parte e o PDF ajustado à mão. A consulta passa mais tempo na papelada do que no paciente.",
-      "No Nutriii, o consultório inteiro fica num lugar só: da agenda ao prontuário, da avaliação ao plano alimentar com substituições, com o PDF pronto para entregar.",
+      "No Nutriii, o consultório inteiro fica num lugar só. O plano sai em PDF com a marca do consultório, o paciente vê o que você liberar e o recibo sai do mesmo sistema.",
     ],
     features: [
       {
-        title: "Feito para o tempo da consulta",
+        title: "Plano alimentar montado pelo teclado",
         description:
-          "Busca instantânea na base de alimentos, atalhos de teclado, modelos e \"copiar do plano anterior\": o plano alimentar sai em minutos. Cada população tem a sua régua: criança e adolescente, gestante, idoso e atleta, cada um com a classificação certa.",
+          "Busca na TACO, no IBGE e na USDA, medidas caseiras, opções por refeição e substituições sugeridas, com os totais do dia e a adequação às DRIs enquanto você monta. Modelos e a cópia do plano anterior encurtam o caminho.",
         shot: {
-          src: recursos,
-          alt: "Seção do site do Nutriii com os recursos: rápido durante a consulta, prontuário protegido, exames com referência e PDF com a marca do consultório",
+          src: plano,
+          alt: "Editor do plano alimentar no Nutriii, com as refeições, as medidas caseiras e os totais do dia, com dados fictícios",
           kind: "desktop",
         },
       },
       {
-        title: "Pacientes e agenda",
+        title: "O paciente acompanha pelo app",
         description:
-          "Busca única, ficha do paciente, vários calendários, bloqueios, lembrete por e-mail e lembrete pelo WhatsApp com um toque.",
+          "O plano do dia abre sem internet, o diário recebe a foto da refeição, e o peso, a água, as metas e as consultas ficam à mão. Quem não quer instalar nada vê o que você liberar por um link com PIN.",
+        shot: {
+          src: appDiario,
+          alt: "Diário alimentar no app do paciente, com a foto do almoço e o que foi comido",
+          kind: "mobile",
+          comBarraDeStatus: true,
+        },
+      },
+      {
+        title: "Avaliação e exames com referência",
+        description:
+          "Dobras, bioimpedância, curvas da OMS para crianças e adolescentes, gestante e gasto energético, com a evolução em gráfico. Nos exames, cada valor é comparado com a faixa de referência, e o que está fora fica sinalizado.",
+        shot: {
+          src: avaliacao,
+          alt: "Gráficos de evolução de peso, IMC, gordura e cintura de uma paciente fictícia",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "Financeiro do consultório",
+        description:
+          "Entradas e saídas por categoria e forma de pagamento, pacotes com as sessões e as parcelas, recibos em PDF e os 12 meses lado a lado. O pagamento pode ser registrado pela própria consulta.",
+        shot: {
+          src: financeiro,
+          alt: "Movimentações do mês no financeiro do Nutriii, com consultas, pacotes e despesas, com dados fictícios",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "PDF com a marca do consultório",
+        description:
+          "O plano, as orientações, as prescrições e os documentos saem com o logo, a cor, o nome e o CRN de quem atende.",
+        shot: {
+          src: planoPdf,
+          alt: "Duas páginas do PDF de um plano alimentar com a marca de um consultório fictício",
+          kind: "desktop",
+        },
+      },
+      {
+        title: "Agenda que lembra o paciente",
+        description:
+          "Vários calendários, bloqueios e repetição. O lembrete sai por e-mail e, com um toque, pelo WhatsApp, com o link para confirmar ou desmarcar. A pré-consulta também vai por link.",
       },
       {
         title: "Prontuário protegido",
         description:
-          "Histórico de consultas, anamnese por modelo e anexos. O registro finalizado não muda: a correção vira um adendo, com data, autor e CRN, e fica registrado quem abriu cada prontuário.",
+          "O registro finalizado não muda: a correção vira um adendo, com data, autor e CRN. Fica registrado quem abriu cada prontuário, e a secretária nunca o vê.",
       },
       {
-        title: "Avaliação e exames",
+        title: "Mudança em etapas",
         description:
-          "Antropometria por população, dobras e protocolos, bioimpedância, acompanhamento da gestante, fotos de evolução e gasto energético. Nos exames, a faixa de referência por sexo e idade, o que está fora sinalizado e a evolução em gráfico.",
-        shot: {
-          src: modulos,
-          alt: "Seção de módulos do site do Nutriii, com o que já funciona no beta na web e o que vem depois",
-          kind: "desktop",
-        },
-      },
-      {
-        title: "Plano alimentar, prescrições e documentos",
-        description:
-          "Bases de alimentos com medidas caseiras, opções por refeição, substituições, metas e adequação e versões do plano. Suplementos, manipulados, orientações, atestados e pedido de exames, com os modelos do consultório e o PDF com logo, cor e CRN.",
-      },
-      {
-        title: "Dado de saúde tratado como dado sensível",
-        description:
-          "Cada consultório vê só os próprios dados, a secretária nunca vê o prontuário, fica registrado quem abriu cada prontuário, quando e de onde, e o login tem verificação em duas etapas para toda a equipe.",
-        shot: {
-          src: dadosDeSaude,
-          alt: "Seção do site do Nutriii sobre dados de saúde: cada consultório vê só os próprios dados e a secretária nunca vê o prontuário",
-          kind: "desktop",
-        },
+          "Quem vem de outra plataforma traz o cadastro por planilha, os PDFs do prontuário antigo, o histórico de medidas e a planilha de atendimentos, cada etapa com prévia.",
       },
     ],
     audienceDetail: [
       {
         title: "Nutricionistas clínicos",
         description:
-          "Atendem em consultório e montam avaliação, plano alimentar e prescrições durante a consulta.",
+          "Montam avaliação, plano alimentar e prescrições durante a consulta, no computador ou no app.",
       },
       {
         title: "Consultórios com equipe",
         description:
-          "Do consultório de um nutricionista só ao que tem equipe: cada nutricionista tem o próprio acesso.",
+          "Cada nutricionista tem o próprio acesso e, por padrão, vê só os próprios pacientes.",
       },
       {
         title: "Secretárias",
         description:
-          "Cuidam da agenda e do cadastro dos pacientes, sem acesso ao prontuário.",
+          "Cuidam da agenda, do cadastro e do financeiro, sem acesso ao prontuário.",
+      },
+      {
+        title: "Pacientes",
+        description:
+          "Entram no app com o convite do consultório e acompanham o plano no dia a dia.",
       },
     ],
     faq: [
       {
         q: "O Nutriii já está aberto para todos?",
-        a: "Ainda não. O Nutriii está em beta fechado: um consultório entra só com o convite da equipe. Para participar, fale com a gente pelo site do Nutriii.",
+        a: "Sim. A conta é criada no site do Nutriii, com 30 dias grátis e sem cartão de crédito.",
       },
       {
-        q: "O paciente vai ter um app?",
-        a: "Vai. O app do paciente, com o plano alimentar que abre sem internet, o diário com foto, as metas e os lembretes, chega depois do beta do consultório na web.",
+        q: "O paciente tem um app?",
+        a: "Tem, na App Store e no Google Play. O paciente entra com o convite do consultório, e o mesmo app tem o modo do nutricionista.",
       },
       {
         q: "A secretária vê o prontuário?",
-        a: "Não. A secretária cuida da agenda e do cadastro, e o prontuário, a avaliação, os exames e o plano ficam só com os nutricionistas.",
+        a: "Não. Ela cuida da agenda, do cadastro e do financeiro. O prontuário, a avaliação, os exames e o plano ficam só com os nutricionistas.",
       },
       {
         q: "O Nutriii usa inteligência artificial?",
-        a: "Ainda não. Quando chegar, ela vai sugerir e o nutricionista decide: nada é gravado sem ele salvar, e o recurso só funciona se o consultório ligar.",
+        a: "Só para transformar em texto o que a equipe dita, e se o titular do consultório ligar o recurso. Ela não resume, não sugere e não decide nada, e o áudio não fica guardado.",
+      },
+      {
+        q: "Dá para trazer os pacientes de outra plataforma?",
+        a: "Dá, em etapas, por planilha e por PDF. O Nutriii nunca pede a senha da plataforma antiga.",
       },
       {
         q: "Quanto custa?",
-        a: "O preço de lançamento é um valor por profissional clínico, por mês, e a secretária não paga. Os valores estão na página de preços do site do Nutriii.",
+        a: "Um valor por profissional clínico, por mês, e a secretária não paga. Os valores estão na página de preços do site do Nutriii.",
       },
     ],
   },

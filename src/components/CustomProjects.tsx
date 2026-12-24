@@ -39,7 +39,7 @@ export default function CustomProjects() {
               <article
                 key={project.slug}
                 aria-labelledby={titleId}
-                className="flex flex-col rounded-3xl border border-border bg-background p-5 sm:p-8"
+                className="flex min-w-0 flex-col rounded-3xl border border-border bg-background p-5 sm:p-8"
               >
                 <ShotFrame shot={project.shot} host={host} />
 
