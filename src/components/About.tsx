@@ -1,4 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
+import joaoFilipi from "@/assets/equipe/joao-filipi.webp";
+import { FOUNDER } from "@/data/company";
+import { ExternalButton } from "./products/ProductBits";
 import SectionLabel from "./SectionLabel";
 
 const values = [
@@ -83,6 +87,30 @@ export default function About() {
               </div>
             ))}
           </div>
+        </div>
+
+        {/* Quem está à frente da empresa */}
+        <div className="mt-16 flex flex-col items-start gap-6 rounded-3xl border border-border bg-surface p-6 sm:flex-row sm:items-center sm:p-8">
+          <Image
+            src={joaoFilipi}
+            alt={`Foto de ${FOUNDER.name}`}
+            sizes="112px"
+            className="h-28 w-28 shrink-0 rounded-full object-cover"
+          />
+          <div className="flex-1">
+            <p className="text-sm font-medium text-muted">Quem comanda a HelpFlux</p>
+            <h3 className="mt-1 text-2xl font-semibold">{FOUNDER.name}</h3>
+            <p className="mt-2 max-w-2xl leading-relaxed text-muted">
+              Fundador e engenheiro de software. Está à frente da empresa e dos
+              produtos, do desenho da ideia ao sistema no ar.
+            </p>
+          </div>
+          <ExternalButton
+            href={FOUNDER.site}
+            ariaLabel={`Conhecer ${FOUNDER.name} no site pessoal`}
+          >
+            Conhecer o João
+          </ExternalButton>
         </div>
       </div>
     </section>

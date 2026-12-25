@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import { FOUNDER } from "@/data/company";
 import { productPath, products } from "@/data/products";
 
 export default function Footer() {
@@ -19,6 +20,17 @@ export default function Footer() {
             <div className="text-xs text-white/60 space-y-1">
               <p>HELPFLUX SOLUÇÕES EM TECNOLOGIA LTDA</p>
               <p>CNPJ: 58.063.432/0001-21</p>
+              <p>
+                Fundador:{" "}
+                <a
+                  href={FOUNDER.site}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-11 items-center underline underline-offset-4 transition-colors duration-200 hover:text-white md:min-h-0"
+                >
+                  {FOUNDER.name}
+                </a>
+              </p>
             </div>
           </div>
 
