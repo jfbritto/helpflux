@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 import SectionLabel from "@/components/SectionLabel";
 import { CheckIcon } from "@/components/icons";
 import {
-  ExternalButton,
+  ProductLinks,
   PlatformBadges,
   ProductLogo,
   ProductVisual,
@@ -85,7 +85,8 @@ function JsonLd({ product }: { product: Product }) {
       url: product.site,
       mainEntityOfPage: url,
       image: `${SITE_URL}${product.shot.src.src}`,
-      applicationCategory: "BusinessApplication",
+      applicationCategory:
+        product.area === "financas" ? "FinanceApplication" : "BusinessApplication",
       operatingSystem: product.platforms.map((p) => operatingSystem[p]).join(", "),
       inLanguage: "pt-BR",
       publisher: {
@@ -176,14 +177,12 @@ export default async function ProductPage({ params }: Props) {
                   )}
                 </div>
 
-                <div className="flex flex-col gap-3 sm:flex-row">
-                  <ExternalButton
-                    href={product.site}
+                <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                  <ProductLinks
+                    product={product}
                     tone="solid"
-                    ariaLabel={`Acessar o site do ${product.name} (abre em nova aba)`}
-                  >
-                    Acessar o site do {product.name}
-                  </ExternalButton>
+                    label={`Acessar o site do ${product.name}`}
+                  />
                   <a
                     href="#recursos"
                     className="inline-flex min-h-11 items-center justify-center rounded-full border-2 border-foreground px-6 py-2.5 text-sm font-semibold text-foreground transition-colors hover:bg-foreground hover:text-white"
@@ -340,17 +339,16 @@ export default async function ProductPage({ params }: Props) {
                   Conheça o {product.name} de perto
                 </h2>
                 <p className="mx-auto mb-9 max-w-2xl text-lg leading-relaxed text-white/75">
-                  No site do {product.name} você encontra mais detalhes e o
-                  caminho para começar.
+                  {product.stores
+                    ? "O app é gratuito: escolha a loja do seu celular para instalar."
+                    : `No site do ${product.name} você encontra mais detalhes e o caminho para começar.`}
                 </p>
                 <div className="flex flex-col justify-center gap-3 sm:flex-row">
-                  <ExternalButton
-                    href={product.site}
+                  <ProductLinks
+                    product={product}
                     tone="light"
-                    ariaLabel={`Acessar o site do ${product.name} (abre em nova aba)`}
-                  >
-                    Acessar o site do {product.name}
-                  </ExternalButton>
+                    label={`Acessar o site do ${product.name}`}
+                  />
                   <Link
                     href="/#produtos"
                     className="inline-flex min-h-11 items-center justify-center rounded-full border-2 border-white/30 px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/15"

@@ -7,6 +7,7 @@ import { treinaedu } from "./produtos/treinaedu";
 import { beautymetrics } from "./produtos/beautymetrics";
 import { taketicket } from "./produtos/taketicket";
 import { kanean } from "./produtos/kanean";
+import { meuSaldoFacil } from "./produtos/meu-saldo-facil";
 
 export const SITE_URL = "https://helpflux.com.br";
 
@@ -44,6 +45,11 @@ export const areas: Area[] = [
     description:
       "Problemas urbanos registrados por quem mora e acompanhados por quem resolve.",
   },
+  {
+    id: "financas",
+    name: "Finanças pessoais",
+    description: "O saldo do mês, os gastos por categoria e as parcelas do cartão.",
+  },
 ];
 
 /** Ordem da vitrine (a mesma das áreas, para a alternância dos cartões seguir a página) */
@@ -56,6 +62,7 @@ export const products: Product[] = [
   beautymetrics,
   taketicket,
   kanean,
+  meuSaldoFacil,
 ];
 
 export function productsByArea(area: AreaId) {

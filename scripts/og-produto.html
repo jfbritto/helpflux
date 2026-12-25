@@ -2,7 +2,8 @@
 <!--
   Cartão de compartilhamento de cada produto (public/og/<slug>.jpg), 1200x630.
   Os dados vêm pela URL: nome, frase, logo e tela (caminhos a partir da raiz
-  do repositório) e solto=1 quando a logo é um desenho sem quadro.
+  do repositório) solto=1 quando a logo é um desenho sem quadro e celular=1 quando a tela é
+  de celular.
 
   Sirva a raiz (python3 -m http.server 8123), abra a URL num navegador de
   1200x630 e salve a captura em JPG. Exemplo:
@@ -33,18 +34,21 @@
   .barra { height: 34px; background: #EEF1F0; display: flex; align-items: center; gap: 8px; padding-left: 16px; }
   .barra i { width: 11px; height: 11px; border-radius: 50%; background: #C3C9CC; }
   .janela img { width: 100%; display: block; }
+  .celular { left: 760px; top: 60px; transform: none; width: 300px; border-radius: 44px; border: 10px solid #000; }
+  .celular .barra { display: none; }
 </style>
 </head>
 <body>
   <div class="texto"><img class="logo" id="logo" alt=""><p class="nome" id="nome"></p><p class="frase" id="frase"></p></div>
   <div class="marca"><img src="../public/brand/symbol-white.svg" alt="">Um produto HelpFlux</div>
-  <div class="janela"><div class="barra"><i></i><i></i><i></i></div><img id="tela" alt=""></div>
+  <div class="janela" id="janela"><div class="barra"><i></i><i></i><i></i></div><img id="tela" alt=""></div>
   <script>
     const q = new URLSearchParams(location.search);
     nome.textContent = q.get("nome");
     frase.textContent = q.get("frase");
     logo.src = "../" + q.get("logo");
     tela.src = "../" + q.get("tela");
+    if (q.get("celular")) janela.classList.add("celular");
     if (q.get("solto")) logo.classList.add("solto");
   </script>
 </body>

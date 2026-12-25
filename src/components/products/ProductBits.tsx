@@ -19,6 +19,11 @@ export function hostOf(url: string) {
   return url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 }
 
+/** O endereço que aparece junto do nome: o site, ou as lojas quando só há app */
+export function placeOf(product: Product) {
+  return product.stores ? "App Store e Google Play" : hostOf(product.site);
+}
+
 /*
  * Carregamento: a captura da primeira dobra carrega na hora, sem pré-carga,
  * para não disputar banda com a fonte do título (o maior texto da tela no
@@ -278,6 +283,47 @@ export function InternalButton({
       {children}
       <ArrowRightIcon className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
     </Link>
+  );
+}
+
+/** Botão para o site do produto ou, no app sem site, um botão para cada loja */
+export function ProductLinks({
+  product,
+  label = "Acessar o site",
+  tone,
+}: {
+  product: Product;
+  label?: string;
+  tone?: "outline" | "solid" | "light";
+}) {
+  if (product.stores) {
+    return (
+      <>
+        <ExternalButton
+          href={product.stores.ios}
+          tone={tone}
+          ariaLabel={`Ver o ${product.name} na App Store (abre em nova aba)`}
+        >
+          App Store
+        </ExternalButton>
+        <ExternalButton
+          href={product.stores.android}
+          tone={tone}
+          ariaLabel={`Ver o ${product.name} no Google Play (abre em nova aba)`}
+        >
+          Google Play
+        </ExternalButton>
+      </>
+    );
+  }
+  return (
+    <ExternalButton
+      href={product.site}
+      tone={tone}
+      ariaLabel={`Acessar o site do ${product.name} (abre em nova aba)`}
+    >
+      {label}
+    </ExternalButton>
   );
 }
 
