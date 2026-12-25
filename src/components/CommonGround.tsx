@@ -24,8 +24,8 @@ const items = [
   {
     icon: PhoneIcon,
     title: "Apps para iOS e Android",
-    text: "Sete produtos já têm app na App Store e no Google Play. No Hotel em Dia, no HelpDiet e no HelpCheck, o app guarda o trabalho feito sem internet e envia quando a conexão volta. No Nutriii, o plano alimentar abre sem sinal, e no TakeTicket, o ingresso também.",
-    usedIn: ["Hotel em Dia", "HelpDiet", "HelpCheck", "Nutriii", "TreinaEdu", "TakeTicket", "Kanean"],
+    text: "Oito produtos já têm app na App Store e no Google Play. No Hotel em Dia, no HelpDiet e no HelpCheck, o app guarda o trabalho feito sem internet e envia quando a conexão volta. No Nutriii, o plano alimentar abre sem sinal, e no TakeTicket, o ingresso também.",
+    usedIn: ["Hotel em Dia", "HelpDiet", "HelpCheck", "Nutriii", "TreinaEdu", "TakeTicket", "Kanean", "Meu Saldo Fácil"],
   },
   {
     icon: ShieldIcon,

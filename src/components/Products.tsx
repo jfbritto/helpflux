@@ -9,12 +9,12 @@ import type { Product } from "@/data/types";
 import {
   Chips,
   CheckList,
-  ExternalButton,
+  ProductLinks,
   InternalButton,
   PlatformBadges,
   ProductLogo,
   ProductVisual,
-  hostOf,
+  placeOf,
 } from "./products/ProductBits";
 
 function ProductShowcase({
@@ -42,7 +42,7 @@ function ProductShowcase({
             <h4 id={titleId} className="text-xl font-semibold leading-tight">
               {product.name}
             </h4>
-            <p className="truncate text-sm text-muted">{hostOf(product.site)}</p>
+            <p className="truncate text-sm text-muted">{placeOf(product)}</p>
           </div>
         </div>
 
@@ -77,19 +77,14 @@ function ProductShowcase({
           </div>
         </dl>
 
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
           <InternalButton
             href={productPath(product)}
             ariaLabel={`Conhecer o produto ${product.name}`}
           >
             Conhecer o produto
           </InternalButton>
-          <ExternalButton
-            href={product.site}
-            ariaLabel={`Acessar o site do ${product.name} (abre em nova aba)`}
-          >
-            Acessar o site
-          </ExternalButton>
+          <ProductLinks product={product} />
         </div>
       </div>
     </article>

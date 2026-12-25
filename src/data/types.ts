@@ -2,7 +2,7 @@ import type { StaticImageData } from "next/image";
 
 export type Platform = "web" | "ios" | "android";
 
-export type AreaId = "hospitalidade" | "saude" | "educacao" | "beleza" | "eventos" | "cidades";
+export type AreaId = "hospitalidade" | "saude" | "educacao" | "beleza" | "eventos" | "cidades" | "financas";
 
 export interface Area {
   id: AreaId;
@@ -52,8 +52,10 @@ export interface Product {
   slug: string;
   name: string;
   area: AreaId;
-  /** Site oficial do produto */
+  /** Site oficial do produto (ou a ficha na loja, quando só existe o app) */
   site: string;
+  /** Só para app sem site próprio: os botões levam às lojas em vez do site */
+  stores?: { ios: string; android: string };
   logo: StaticImageData;
   /** "tile": a logo já é um quadrado colorido; "icon": desenho solto, vai num quadro branco */
   logoKind: "icon" | "tile";

@@ -20,7 +20,7 @@ const poppins = Poppins({
 
 const title = "HelpFlux | SaaS para hotéis, cozinhas, nutricionistas, treinamento, beleza, eventos e cidades";
 const description =
-  "A HelpFlux cria e mantém Hotel em Dia, HelpDiet, HelpCheck, Nutriii, TreinaEdu, BeautyMetrics, TakeTicket e Kanean: software para hotelaria, segurança dos alimentos, consultórios de nutrição, treinamento, beleza, venda de ingressos e problemas urbanos. Também desenvolve sistemas sob medida.";
+  "A HelpFlux cria e mantém Hotel em Dia, HelpDiet, HelpCheck, Nutriii, TreinaEdu, BeautyMetrics, TakeTicket, Kanean e Meu Saldo Fácil: software para hotelaria, segurança dos alimentos, consultórios de nutrição, treinamento, beleza, venda de ingressos, problemas urbanos e finanças pessoais. Também desenvolve sistemas sob medida.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://helpflux.com.br"),
@@ -51,6 +51,7 @@ export const metadata: Metadata = {
     "beautymetrics",
     "taketicket",
     "kanean",
+    "meu saldo fácil",
     "sistema sob medida",
     "software como serviço",
   ],
