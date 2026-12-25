@@ -10,8 +10,7 @@ import checkin from "@/assets/produtos/taketicket/check-in.webp";
  * política de reembolso, conferidos em 24/12/2026) e o repositório
  * taketicket (CLAUDE.md e docs/RETOMADA.md).
  * Estágio: vendas no ar, com organizadores parceiros (sem cadastro aberto).
- * O app foi enviado às lojas em 23/12/2026 e ainda não saiu: quando sair,
- * mudar platforms, platformNote e a pergunta do app.
+ * App na App Store e no Google Play, fichas conferidas em 25/12/2026.
  * Capturas: quadros dos vídeos da central de ajuda, com o evento fictício
  * "Noite Aurora". A home do site mostra eventos de verdade e ficou de fora.
  */
@@ -33,9 +32,9 @@ export const taketicket: Product = {
     "Check-in na portaria com a câmera do celular",
   ],
   audience: ["Produtores de eventos", "Artistas e turnês", "Casas de show", "Público"],
-  platforms: ["web"],
+  platforms: ["web", "ios", "android"],
   platformNote:
-    "Funciona no navegador do computador e do celular. O app para iPhone e Android chega em breve às lojas.",
+    "Funciona no navegador do computador e do celular. Também tem app na App Store e no Google Play, para o público e para a portaria.",
   shot: {
     src: evento,
     alt: "Página de um evento fictício no TakeTicket, com a data, o local e a escolha dos ingressos",
@@ -138,7 +137,7 @@ export const taketicket: Product = {
       },
       {
         q: "Tem aplicativo?",
-        a: "Ainda não nas lojas: o app para iPhone e Android chega em breve. Hoje a compra, os ingressos e o check-in funcionam no navegador do celular.",
+        a: "Sim, grátis na App Store e no Google Play. Os ingressos abrem mesmo sem internet, e a equipe da portaria lê o QR code mesmo com sinal ruim. Quem prefere não instalar usa tudo pelo navegador do celular.",
       },
       {
         q: "Quem faz o TakeTicket?",
